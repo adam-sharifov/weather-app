@@ -1,0 +1,142 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding: 40px 16px;
+    font-family: -apple-system, "Segoe UI", Roboto, sans-serif;
+    color: white;
+    background: linear-gradient(180deg, #3a7bd5 0%, #8ec5fc 100%);
+}
+
+body.night {
+    background: linear-gradient(180deg, #0f1c3f 0%, #2c3e70 100%);
+}
+
+.app {
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 16px;
+    font-weight: 500;
+    opacity: 0.8;
+    margin-bottom: 16px;
+}
+
+.search {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 48px;
+}
+
+input {
+    flex: 1;
+    padding: 12px 16px;
+    font-size: 16px;
+    color: white;
+    background: rgba(255, 255, 255, 0.2);
+    border: none;
+    border-radius: 12px;
+    outline: none;
+}
+
+input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+button {
+    padding: 12px 18px;
+    font-size: 16px;
+    color: white;
+    background: rgba(255, 255, 255, 0.3);
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+#weather h2 {
+    font-size: 34px;
+    font-weight: 400;
+}
+
+.country {
+    opacity: 0.8;
+}
+
+.temp {
+    font-size: 96px;
+    font-weight: 200;
+    line-height: 1;
+    margin: 12px 0 32px;
+}
+
+.details {
+    display: flex;
+    gap: 10px;
+}
+
+.box {
+    flex: 1;
+    padding: 14px;
+    text-align: left;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    border-radius: 16px;
+}
+
+.box span {
+    font-size: 11px;
+    text-transform: uppercase;
+    opacity: 0.7;
+}
+
+.box p {
+    font-size: 20px;
+    margin-top: 6px;
+}
+
+.error {
+    color: #ffd6d6;
+}
+
+.condition {
+    font-size: 20px;
+    margin: -20px 0 32px;
+}
+
+.forecast {
+    margin-top: 16px;
+    padding: 8px 16px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    border-radius: 16px;
+}
+
+.day {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15)
+}
+
+.day:last-child {
+    border-bottom: none;
+}
+
+.day-name {
+    width: 50px;
+    text-align: left;
+}
+
+.day span:last-child {
+    width: 90px;
+    text-align: right;
+}
